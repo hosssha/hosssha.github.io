@@ -89,10 +89,8 @@ h3 { margin: 0 0 .45rem; font-size: 1.25rem; }
 .portrait {
   width: 13rem;
   height: 16.25rem;
-  object-fit: cover;
-  object-position: center;
-  -webkit-mask-image: radial-gradient(ellipse 82% 90% at center, #000 60%, rgba(0, 0, 0, .78) 76%, transparent 100%);
-  mask-image: radial-gradient(ellipse 82% 90% at center, #000 60%, rgba(0, 0, 0, .78) 76%, transparent 100%);
+  object-fit: contain;
+  object-position: center bottom;
 }
 .text-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: 1.5rem; font-size: .95rem; }
 
