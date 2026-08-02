@@ -1,1026 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Hoss Shafagh's professional profile, research, publications, teaching, and mentorship.">
-    <meta name="author" content="Hoss Shafagh">
-
-    <title>Hoss Shafagh</title>
-
-    <!-- Bootstrap Core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="css/scrolling-nav.css" rel="stylesheet">
-
-    <!-- nice figures  -->
-    <link rel="stylesheet" href="css/font-awesome.css">
-
-    <!--  news ticker -->
-    <link rel="stylesheet" href="css/bootstrap-theme.min.css">
-    <link rel="stylesheet" href="css/site.css" type="text/css"/>
-
-
-
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-    
-    <script>
-        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-         (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-         m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-         })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-         
-         ga('create', 'UA-79132319-2', 'auto');
-         ga('set', 'anonymizeIp', true);
-         ga('send', 'pageview');
-
-    </script>
-    
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hoss Shafagh is a security engineering leader and systems researcher working across cryptography, PKI, distributed systems, and privacy.">
+  <link rel="canonical" href="https://hosssha.com/">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css?v=2">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Hoss Shafagh · Security engineering leader and systems researcher">
+  <meta property="og:description" content="Security engineering, technical leadership, cryptography, PKI, and privacy-preserving systems.">
+  <meta property="og:url" content="https://hosssha.com/">
+  <meta property="og:image" content="https://hosssha.com/images/portrait-light.jpeg">
+  <meta name="twitter:card" content="summary">
+  <title>Hoss Shafagh · Security engineering leader and systems researcher</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hoss Shafagh",
+    "url": "https://hosssha.com/",
+    "image": "https://hosssha.com/images/portrait-light.jpeg",
+    "jobTitle": "Security Engineering Leader",
+    "worksFor": {"@type": "Organization", "name": "Netflix"},
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "ETH Zurich"},
+      {"@type": "CollegeOrUniversity", "name": "RWTH Aachen University"}
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/hshafagh",
+      "https://github.com/hosseinsh",
+      "https://scholar.google.com/citations?user=UrlPweEAAAAJ"
+    ]
+  }
+  </script>
 </head>
-
-<!-- The #page-top ID is part of the scrolling feature - the data-spy and data-target are part of the built-in Bootstrap scrollspy function -->
-
-<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
-
-    <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
-        <div class="container">
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand page-scroll" href="#page-top">Hoss Shafagh</a>
-            </div>
-
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse navbar-ex1-collapse">
-                <ul class="nav navbar-nav">
-                    <!-- Hidden li included to remove active class from about link when scrolled up past about section -->
-                    <li class="hidden">
-                        <a class="page-scroll" href="#page-top"></a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#research">Research</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#projects">Students</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#publication">Publications</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#teaching">Teaching</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#misc">Misc</a>
-                    </li>
-                    <li>
-                        <a target="_blank" rel="noopener noreferrer" href="https://people.inf.ethz.ch/mshafagh/wiki">My Wiki <i class="fa fa-external-link" aria-hidden="true"></i> </a>
-                    </li>
-
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container -->
+<body>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Hoss Shafagh</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="#about">About</a>
     </nav>
+  </header>
 
-    <!-- Intro Section -->
-    <section id="intro" class="intro-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-
-                    <div class="profile-image">
-                        <img src="images/Bild.png" alt="Portrait of Hoss Shafagh">
-                    </div>
-                    
-                    <div class="list-inline text-left social-links" aria-label="Social profiles">
-                        
-                        <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/hoss_shafagh" aria-label="Twitter">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-
-                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/hosseinsh" aria-label="GitHub">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-
-                        <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/hshafagh" aria-label="LinkedIn">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-
-                        <a target="_blank" rel="noopener noreferrer" href="https://keybase.io/hosseinsh" aria-label="Keybase">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-key fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-
-                        <a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=UrlPweEAAAAJ&amp;hl=en" aria-label="Google Scholar">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-google fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-                    </div>
-                    <p><strong>Hoss Shafagh</strong></p>
-                    <p><strong>Since the end of 2018, I have worked at Netflix as a Senior Security Engineer in California.</strong></p>
-                    <p>At Netflix, I co-lead the PKI strategy efforts, co-own the TLS certificate lifecycle management service, and partner with cross-functional teams to help with secure system design aspects.</p>
-                    <p>
-                        Prior to that I was a researcher at ETH Zurich, Switzerland, affiliated with the  <a target="_blank" rel="noopener noreferrer"  href="http://www.vs.inf.ethz.ch/">Distributed Systems Group</a>.
-                        My research focus has been on enabling the vision of data ownership, where users retain control over their data, and service providers only see and process encrypted data.
-                        More specifically, I have designed and built encrypted data processing, and cryptographic-based authorization systems.
-                        In general, I follow research in the systems, networking, and security domain.
-                        </p><p>
-                        I obtained my Ph.D. from ETH Zurich in summer 2018.
-                        The title of my dissertation is "Retaining Data Ownership in the Internet of Things" (<a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_dissertation_2018.pdf">PDF</a>) and
-                        my examination committee consisted of Prof. <a target="_blank" rel="noopener noreferrer"  href="http://csl.stanford.edu/~pal/">Philip Levis</a> and my co-advisers Prof. <a target="_blank" rel="noopener noreferrer" href="http://www.syssec.ethz.ch/people/capkun.html">Srdjan Capkun</a> and Prof. <a target="_blank" rel="noopener noreferrer" href="https://people.inf.ethz.ch/mattern/">Friedemann Mattern</a>.
-                        Before that, I graduated with M.Sc. and B.Sc. degrees in Computer Science from <a target="_blank" rel="noopener noreferrer"  href="http://www.rwth-aachen.de/">RWTH Aachen University</a>, Germany.
-                        I conducted my master's thesis at <a target="_blank" rel="noopener noreferrer"  href="https://www.sics.se/">SICS (Swedish Institute of Computer Science)</a> in the area of
-                        delegated public-key-based authentication for the Internet of Things.
-                        In summer 2015, I was a research intern at <a target="_blank" rel="noopener noreferrer"  href="https://sing.stanford.edu/site">Stanford</a>, with <a target="_blank" rel="noopener noreferrer"  href="http://csl.stanford.edu/~pal/">Philip Levis</a>.
-                    
-                    
-                    <p>
-                    To learn more about our decentralized access authorization project Droplet check out: <a target="_blank" rel="noopener noreferrer" href="https://dropletchain.github.io">dropletchain.github.io</a><br>
-                    TimeCrypt is our encrypted time-series data analytics system: <a target="_blank" rel="noopener noreferrer" href="https://timecrypt.io">timecrypt.io</a><br>
-                    Talos is our encrypted data processing project: <a target="_blank" rel="noopener noreferrer" href="https://talos-crypto.github.io">talos-crypto.github.io</a>
-                    </p>
-                    <br>
-                    <br>
-<!--
-<div class="col-md-4">
-    <div class="panel panel-default">
-        <div class="panel-heading"> <span class="glyphicon glyphicon-list-alt"></span><b>Activities</b></div>
-        <div class="panel-body">
-            <div class="row">
-                <div class="col-xs-12">
-                    <ul id="mynews">
-                        <li class="news-item"> Sep. 2016: We will <a href="https://youtu.be/Wn5J3fnjpQM">demo</a> our project Talos at SenSys'16 in Stanford, USA</li>
-                        <li class="news-item"> Aug. 2016: Finally taking part of my  <a href="https://people.inf.ethz.ch/mshafagh/wiki">private wiki</a> online! </li>
-                        <li class="news-item"> Jun. 2016: Organized our annual <a href="http://www.vs.inf.ethz.ch/edu/FS2016/I2/reversi/">Reversi Turnier</a> as part of our <a href="http://www.vs.inf.ethz.ch/edu/FS2016/I2/">Informatik II lecture</a> </li>
-                        <li class="news-item"> May. 2016: Initial launch of our project webpage for Talos: <a href="http://talos-crypto.github.io/">http://talos-crypto.github.io</a></li>
-                        <li class="news-item"> Apr. 2016: Giving a short talk at <a href="http://www.systems.ethz.ch/lunchseminar/spring2016">System's Group lunch seminar</a> at ETH Zurich.</li>
-                        <li class="news-item"> Mar. 2016: Invited Talk at <a href="http://www.inria.fr/en/centre/lille">INRIA</a> in Lille, France.</li>
-                        <li class="news-item"> Jan. 2016: Our Paper "CrossZig" is accepted to appear at <a href="http://ipsn.acm.org/2016/">ACM/IEEE IPSN'16</a> in Vienna, Austria.</li>
-                        <li class="news-item"> Jan. 2016: Attending the <a href="http://www.realworldcrypto.com/rwc2016">Real World Crypto Workshop</a> at Stanford, USA</li>
-                        <li class="news-item"> Jan. 2016: Attending the <a href="http://www.ieee-security.org/TC/SP2016/studentpc.html">IEEE S&amp;P'15 Student PC</a> meeting at Google HQ in Mountain View, USA</li>
-                        <li class="news-item"> Nov. 2015: Presenting our Paper <a href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_SenSys15_Talos">"Talos"</a> at <a href="http://sensys.acm.org/2015">ACM SenSys'15</a>' in Seoul, South Korea</li>
-                        <li class="news-item"> Sep. 2015: Presenting our Poster at <a href="http://www.sigmobile.org/mobicom/2015/">ACM Mobicom'15</a> in Paris, France</li>
-                        <li class="news-item"> Jul. 2015: Presenting at <a href="https://www.eff.org/studentresearchcolloquium2015">EFF Student Security Research Colloquium</a> in San Francisco, USA</li>
-                        <li class="news-item"> Jul. 2015: Our Poster got accepted to <a href="https://www.usenix.org/conference/usenixsecurity15/poster-session">USENIX Security'15</a> in Washington, D.C., USA</li>
-                        <li class="news-item"> Jun.-Aug. 2015: Visiting Researcher at <a href="http://csl.stanford.edu/~pal/">Philip Levis</a> Group at Stanford, USA</li>
-                        <li class="news-item"> May. 2015: Invited talk at SAMSUNG in Seoul, South Korea</li>
-                        <li class="news-item"> Apr. 2015: Attending <a href="http://ipsn.acm.org/2015/">ACM/IEEE IPSN'15</a> in Seattle, USA</li>
-                        <li class="news-item"> Feb. 2014: Serving as PC member on <a href="http://conta.uom.gr/IoTCPSsecurity2015/">the IEEE Workshop on Security and Privacy for IoT and CPS </a></li>
-                        <li class="news-item"> Jan. 2015: Attending the <a href="http://ipsn.acm.org/2015/organization.html?v=1">ACM/IEEE IPSN'15 Shadow PC</a> meeting at University of Houston, USA</li>
-                        <li class="news-item"> Sep. 2014: Presenting our Poster at <a href="http://www.sigmobile.org/mobicom/2014/">ACM Mobicom'14</a> in Maui, USA</li>
-                        <li class="news-item"> Oct. 2014: Invited talk at SAMSUNG in Seoul, South Korea</li>
-                        <li class="news-item"> Jun. 2014: Attending the <a href="http://www.icri-sc.org/workshop-2014/program/">Intel Workshop on Cyberphysical and Mobile Security 2014</a> in Darmstadt, Germany</li>
-                        <li class="news-item"> Oct. 2013: Attending the <a href="http://www.zisc.ethz.ch/news-and-events/ws2013.html">ZISC workshop on “Securing Future Communication Networks against Emerging Threats”</a> in Zurich, Switzerland</li>
-                        <li class="news-item"> Oct. 2013: Attending the <a href="http://wireless2020.de/">Wireless 2020 Symposim</a> in Berlin, Germany</li>
-                        <li class="news-item"> Sep. 2013: Student Volunteer at <a href="http://www.ubicomp.org/ubicomp2013/">ACM UbiComp'13</a> in Zurich, Switzerland</li>
-                        <li></li>
-                        <li></li>
-                        <li></li>
-                    </ul>
-                </div>
-            </div>
+  <main>
+    <span id="intro" class="legacy-anchor" aria-hidden="true"></span>
+    <section id="about" class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Security · Systems · Leadership</p>
+        <h1 id="page-title">Hoss Shafagh</h1>
+        <p class="hero-statement">Security engineering leader and systems researcher.</p>
+        <div class="reading-column">
+          <p>I work at the intersection of security engineering, distributed systems, and technical leadership. I build and lead work on foundational security systems, including identity, cryptography, PKI, and secure infrastructure at scale.</p>
+          <p class="currently">Currently leading the Cryptography Services team at Netflix. Previously a researcher at ETH Zurich.</p>
+          <p>My research focuses on data ownership, encrypted data processing, and cryptographic authorization across security, distributed systems, and networking.</p>
+          <p class="meta">Ph.D., ETH Zurich · M.Sc. and B.Sc., RWTH Aachen University</p>
         </div>
-        <div class="panel-footer"> </div>
-    </div>
-</div>-->
-                </div>
-            </div>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                </div>
+        <div class="text-links" aria-label="Professional profiles">
+          <a href="https://www.linkedin.com/in/hshafagh" rel="me noreferrer">LinkedIn</a>
+          <a href="https://github.com/hosseinsh" rel="me noreferrer">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=UrlPweEAAAAJ&amp;hl=en" rel="me noreferrer">Google Scholar</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </div>
+      <img class="portrait" src="images/portrait-light.jpeg" alt="Portrait of Hoss Shafagh" width="1254" height="1254">
     </section>
 
-
-
-
-
-<!-- Projects Section -->
-<section id="research" class="research-section">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <h1>Research</h1>
-                <div>
-                    <h4>TimeCrypt: A Scalable Private Time Series Data Store</h4>
-                    <div class="project-image">
-                        <img src="images/TimeCrypt.png" alt="TimeCrypt system overview">
-                    </div>
-
-                    <p>
-                        Today, a growing number of services collect detailed time series data that is stored in the cloud. Protecting the confidentiality of this vast and continuously generated data, while preserving its utility, is crucial for many applications in this space. TimeCrypt is a system we designed that provides scalable and real-time analytics over large volumes of encrypted time series data. To enable granular access control and efficient analytics over large encrypted streams, we introduce a new encryption-based access control construction that is additively homomorphic. TimeCrypt supports rich functionalities and access control semantics needed for time-series data. In TimeCrypt, data is encrypted end-to-end, and authorized parties can only decrypt and verify queries within their authorized access scope.
-                        <a target="_blank" rel="noopener noreferrer" href="https://timecrypt.io">timecrypt.io</a>,
-                        <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1811.03457">PDF</a>,
-                    </p>
-                    <br>
-                
-                <hr>
-                <div>
-                
-                    <h4>
-                        Droplet: Decentralized Authorization for IoT Data Streams</h4>
-                    <div class="project-image">
-                        <img src="images/blockchain.png" alt="Droplet decentralized authorization overview">
-                </div>
-                    
-                    <p>
-                        Secure storage and management of data generated by the myriad of IoT devices present new challenges in the cloud era.
-                        How do we empower the user with ownership and fine-grained access control for IoT data without sacrificing performance or security?
-                        To address this challenge, we design <a target="_blank" rel="noopener noreferrer" href="https://dropletchain.github.io">Droplet</a> a novel decentralized data access control service, which operates without intermediate trust entities.
-                        We leverage the blockchain technology to bootstrap trust, for a decentralized, secure, and resilient access control management.
-                        Droplet handles time series data, enables reliable sharing among heterogeneous applications from different trust domains, and features a cryptographically-protected fine-grained and scalable access control to data streams.
-                        <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/1806.02057.pdf">PDF</a>
-                        <br><br>
-                        We have implemented three apps on top of Droplet: Fitbit activity tracker, Ava health tracker, and ECOviz smart meter dashboard.
-                        <a target="_blank" rel="noopener noreferrer" href="https://dropletchain.github.io">Project website</a>
-                    </p>
-                    <br>
-                </div>
-                
-                <hr>
-                <div>
-                    <h4>Pilatus: Partially Homomorphic Encrypted Sharing for IoT Data</h4>
-                    <div class="project-image">
-                        <img src="images/Pilatus.png" alt="Pilatus encrypted data-sharing overview">
-                    </div>
-
-                    <p>
-                        IoT applications often utilize the cloud to provide storage and ubiquitous access to collected data. This naturally facilitates data sharing with third-party services and other users, but bears privacy risks, due to data breaches or unauthorized trades with user data. To address these concerns, we present Pilatus, a new data protection platform tailored for the IoT ecosystem, that protects data confidentiality while enabling secure processing and selective sharing of encrypted data. Our solution includes a suite of novel techniques that enable efficient partially homomorphic encryption, re-encryption and decryption. Pilatus grants users low-level control over their cloud data with cryptographic guarantees. Pilatus features a novel encrypted data sharing scheme with revocation capabilities and in situ key-update. We present performance optimizations that make these advanced cryptographic tools practical for mobile platforms.
-                        <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys17_Pilatus.pdf">PDF</a>
-                    </p>
-                    <br>
-                    <br>
-                    <p>
-                        We have implemented an <a target="_blank" rel="noopener noreferrer" href="https://www.avawomen.com">Avawomen</a> app with Pilatus. <a target="_blank" rel="noopener noreferrer" href="https://github.com/Talos-crypto/Talos-Android/tree/master/TalosAndroid/TalosAvaApp">Code</a>
-                    </p>
-                </div>
-
-                <hr>
-                <div>
-                    <h4>Talos: Encrypted Data Processing for the IoT</h4>
-
-                    <div class="project-image">
-                        <img src="images/Talos.png" alt="Talos encrypted data-processing overview">
-                    </div>
-                    <p>
-                        To tackle the data privacy concerns in IoT, we introduce Talos, a system that stores IoT data securely in a Cloud database while still allowing query processing over the encrypted data.
-                        We enable this by encrypting IoT data with a set of cryptographic schemes such as order-preserving and partially homomorphic encryption.
-                        To achieve this in constrained IoT devices, Talos relies on optimized algorithms that accelerate order-preserving and partially homomorphic encryption by 1 to 2 orders of magnitude.
-                        We assess the feasibility of Talos on low-power devices with and without cryptographic accelerators and quantify its overhead regarding energy, computation, and latency.
-                        With a thorough evaluation of our prototype implementation, we show that Talos is a practical system that can provide a high level of security with a reasonable overhead.
-                        <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys15_Talos.pdf">PDF</a>,
-                        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Wn5J3fnjpQM">Demo</a>,
-                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Talos-crypto/Talos-Android">Code</a>
-                    </p>
-                        <br>
-                    <p>
-                        We relied on the <a target="_blank" rel="noopener noreferrer" href="https://www.flocklab.ethz.ch/">FlockLab</a> testbed at ETH Zurich to evaluate the performance of Talos. <a target="_blank" rel="noopener noreferrer" href="https://github.com/hosseinsh/Crypto-Engine-Contiki/tree/development/examples/openmote">Code</a>
-                    </p>
-                    <br>
-                    <br>
-                    
- 
-                    <p>
-                        We have implemented a benchmark tool for the Contiki OS to automate the macro-benchmark of Talos.
-                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/hosseinsh/Crypto-Engine-Contiki">Code</a> <br>
-                        Our <a target="_blank" rel="noopener noreferrer" href="https://github.com/hosseinsh/Crypto-Engine-Contiki/tree/development/cpu/cc2538/dev">drivers</a> for the hardware crypto engine are <a target="_blank" rel="noopener noreferrer" href="https://github.com/contiki-os/contiki/pull/1078">merged</a> into the main <a target="_blank" rel="noopener noreferrer" href="https://github.com/contiki-os/contiki">Contiki repo</a>.
-                    </p>
-
-                    <br>
-                    <p>
-                        We implemented a FitBit app with Talos to operate on encrypted data.
-                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Talos-crypto/Talos-Android">Code</a>, <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=vfgm66qVRAc">Demo</a>
-                    </p>
-                </div>
-                
-
-                <hr>
-                <section>
-                    <h4>Proximity-based Authentication for the Internet of Things</h4>
-
-                        <div class="project-image">
-                            <img src="images/attacker_model.jpg" alt="Proximity-based authentication attacker model">
-                        </div>
-                        <p>
-                        In this project, we introduce a proximity-based authentication approach
-                        for the IoT that works in-band
-                        by solely utilizing the wireless communication interface. The
-                        novelty of this approach lies in its reliance on ambient radio
-                        signals to infer proximity within about one second, and in
-                        its ability to expose imposters located several meters away.
-                        We identify relevant features sensed from the RF channel to
-                        establish a notion of proximity across co-located low-power
-                        devices. We introduce our proximity-based authentication
-                        protocol and show the feasibility of our approach with an
-                        early prototype using off-the-shelf 802.15.4 sensors.
-                        <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter14.pdf">PDF</a>,
-                        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Y0nNuvNFyFs">Demo</a>,
-                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/hosseinsh/proximity">Code</a>
-                        </p>
-                        <p>
-                        </p>
-                </section>
-
-                <hr>
-                <div>
-                    <h4>Low-power Wireless Systems Coexistence</h4>
-
-                    <div class="project-image">
-                        <img src="images/TIIM.png" alt="Wireless interference mitigation overview">
-                    </div>
-                    <p>
-                    The rise of heterogeneity in wireless technologies operating
-                    in the unlicensed bands has been shown to adversely affect
-                    the performance of low-power wireless networks. CrossTechnology
-                    Interference (CTI) is highly uncertain and raises
-                    the need for agile methods that assess the channel conditions
-                    and apply actions maximizing communication success.
-                    To tackle the challenges of CTI, we design and build cognitive systems that can detect CTI and apply effective counter-measures.
-                    <br><br>
-                    This project was led by <a target="_blank" rel="noopener noreferrer" href="https://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a> and resulted in the following systems:
-                    <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN15_TIIM.pdf">TIIM</a>, <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN16_CrossZig.pdf">CrossZig</a>, and <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_SRIF15_CIG.pdf">CIG</a>.
-                    (our <a target="_blank" rel="noopener noreferrer" href="https://people.inf.ethz.ch/hanwar/supplementary.zip">Traces</a>)
-                    </p>
-                </div>
-                <br>
-                <br>
-                <br>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-
-
-
-
-
-
-    <!-- Publication Section -->
-    <section id="publication" class="publication-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h1>Publications</h1>
-
-                        <h4>Conferences and Journals:</h4>
-                        <ul>
-                        
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                              <li><a name="lubu_zeph"></a> Lukas Burkhalter, Nicolas Küchler, Alexander Viand, <b>Hoss Shafagh</b>, Anwar Hithnawi<br>
-                              <a class="publink" href="https://www.usenix.org/conference/osdi21/presentation/burkhalter"><b>
-                              Zeph: Cryptographic Enforcement of End-to-End Data Privacy.</b><br></a>
-                              USENIX Symposium on Operating Systems Design and Implementation (OSDI’21).
-                              <br><br>
-                        
-                        
-                        
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_droplet"></a> <b>Hoss Shafagh</b>, Lukas Burkhalter, Sylvia Ratnasamy, Anwar Hithnawi <br>
-                        <a class="publink" href="https://www.usenix.org/conference/usenixsecurity20/presentation/shafagh"><b>
-                          Droplet: Decentralized Authorization and Access Control for Encrypted Data Streams</b><br></a>
-                        USENIX Security Symposium (Security'20), virtual, August 2020.
-                    
-                        <br><br>
-                            
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_timecrypt"></a>Lukas Burkhalter, Anwar Hithnawi, Alexander Viand, <b>Hoss Shafagh</b>, Sylvia Ratnasamy<br>
-                        <a class="publink" href="https://www.usenix.org/conference/nsdi20/presentation/burkhalter"><b>
-                            TimeCrypt: Encrypted Data Stream Processing at Scale with Cryptographic Access Control</b><br></a>
-                        USENIX Symposium on Networked Systems Design and Implementation (NSDI’20). Santa Clara, USA. February 2020 <br>
-                        <a class="publink" href="https://arxiv.org/pdf/1811.03457.pdf">
-                          [Extended Version]
-                        </a>
-                
-                        <br><br>
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_seccagr"></a>Lukas Burkhalter, Alexander Viand, Matthias Lei, <b>Hoss Shafagh</b>, Anwar Hithnawi<br>
-                        <a class="publink" href="https://ppml-workshop.github.io/ppml/"><b>
-                        Robust Secure Aggregation for Privacy-Preserving Federated Learning with Adversaries,</b><br></a>
-                        Privacy Preserving Machine Learning Workshop (PPML’19), CCS 2019
-                        
-                        <br><br>
-
-                        
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_Droplet_CCSW17"></a>Lukas Burkhalter, <b>Hoss Shafagh</b>, Anwar Hithnawi, Sylvia Ratnasamy<br>
-                            <a class="publink" href="http://arxiv.org/abs/1811.03457"><b>TimeCrypt: A Scalable Private Time Series Data Store.</b><br></a>
-                        In ArXiv, arXiv: [cs.CR], November 2018<br>
-                        Paper (<a class="publink" href="https://arxiv.org/pdf/1811.03457.pdf">.pdf</a>)
-                        
-                        <br><br>
-                            
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="vianda_marble_2018"></a>Alexander Viand, <b>Hoss Shafagh</b><br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/vianda_marble_2018.pdf"><b>Marble: Making Fully Homomorphic Encryption Accessible to All.</b><br></a>
-                        <!-- In 6th--> Workshop on Encrypted Computing and Applied Homomorphic Cryptography (WAHC) (@CCS’18). ACM, Toronto, Canada, October 2018<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/vianda_marble_2018.abstract.txt">Abstract</a>, <a class="publink" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/vianda_marble_2018">BibTeX</a>, Paper (<a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/vianda_marble_2018.pdf">.pdf</a>)
-                        <br><br>
-
-                            
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_Droplet_CCSW17"></a><b>Hoss Shafagh</b>, Lukas Burkhalter, Simon Duquennoy, Anwar Hithnawi, Sylvia Ratnasamy<br>
-                        <a class="publink" href="https://arxiv.org/pdf/1806.02057.pdf"><b>Droplet: Decentralized Authorization for IoT Data Streams.</b><br></a>
-                        In ArXiv, arXiv:1806.02057v1 [cs.CR], June 2018<br>
-                        Paper (<a class="publink" href="https://arxiv.org/pdf/1806.02057.pdf">.pdf</a>)
-                        
-                        <br><br>
-                            
-                            
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_Droplet_CCSW17"></a><b>Hoss Shafagh</b>, Lukas Burkhalter, Anwar Hithnawi, Simon Duquennoy<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_CCSW17_Droplet.pdf"><b>Towards Blockchain-based Auditable Storage and Sharing of IoT Data.</b><br></a>
-                        <!--Proceedings of the 9th--> ACM Cloud Computing Security Workshop (CCSW’17). Dallas, TX, USA. November 2017<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_CCSW17_Droplet.abstract.txt">Abstract</a>, <a class="publink" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_CCSW17_Droplet">BibTeX</a>, Paper (<a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_CCSW17_Droplet.pdf">.pdf</a>)
-
-                        <br><br>
-                        
-                        
-                            
-                            
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_Sensys17"></a><b>Hoss Shafagh</b>, Anwar Hithnawi, Lukas Burkhalter, Pascal Fischli, Simon Duquennoy<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys17_Pilatus.pdf"><b>Secure Sharing of Partially Homomorphic Encrypted IoT Data.</b><br></a>
-                        <!--Proceedings of the 15th--> ACM Conference on Embedded Networked Sensor Systems (SenSys’17). Delft, Netherlands November 2017<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys17_Pilatus.abstract.txt">Abstract</a>, <a class="publink" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_SenSys17_Pilatus">BibTeX</a>, Paper (<a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys17_Pilatus.pdf">.pdf</a>)
-                        <br><br>
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_MobiArch"></a><b>Hoss Shafagh</b>, Anwar Hithnawi<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_MobiArch17.pdf"><b>Privacy-preserving Quantified Self: Secure Sharing and Processing of Encrypted Small Data.</b><br></a>
-                        <!--Proceedings of the--> ACM SIGCOMM 2017 Workshop on Mobility in the Evolving Internet Architecture (MobiArch’17). Los Angeles, CA, USA. August 2017<br>
-                        <a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_MobiArch17.abstract.txt">Abstract</a>, <a class="publink" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_MobiArch17">BibTeX</a>, Paper (<a class="publink" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_MobiArch17.pdf">.pdf</a>)
-                        <br><br>
-
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="SEDA_TDSC16"></a>Jun Young Kim, Wen Hu, <b>Hoss Shafagh</b>, Sanjay Jha<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_TDSC16.pdf"><b>SEDA: Secure Over-The-Air Code Dissemination Protocol for the Internet of Things.</b><br></a>
-                        <!--Proceedings of--> IEEE Transactions on Dependable and Secure Computing (TDSC). Volume: 15, Issue:6, Issue Date: NOVEMBER/DECEMBER 2018 (Accepted in 2016)<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_TDSC16.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_TDSC16">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_TDSC16.pdf">.pdf</a>)
-                        <br><br>
-
-                        
-                        <!--Journal: IEEE Transactions on Dependable and Secure Computing
-                        Issue Date: NOVEMBER/DECEMBER 2018
-                        Volume: 15, Issue:6
-                        On Page(s): 1041-1054
-                        Print ISSN: 1545-5971
-                        Online ISSN: 1545-5971
-                        Digital Object Identifier: 10.1109/TDSC.2016.2639503-->
-                        
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="hanwar:ipsn16:crosszig"></a>Anwar Hithnawi, Su Li, <b>Hoss Shafagh</b>, James Gross, Simon Duquennoy<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN16_CrossZig.pdf"><b>CrossZig: Combating Cross-Technology Interference in Low-power Wireless Networks.</b><br></a>
-                        <!--Proceedings of the 15th--> ACM International Conference on Information Processing in Sensor Networks (IPSN'16). Vienna, Austria. pp. 1-12, April 2016<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN16_CrossZig.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/hanwar_IPSN16_CrossZig">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN16_CrossZig.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_XRDS15"></a><b>Hoss Shafagh</b><br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_XRDS15.pdf"><b>Toward Computing Over Encrypted Data in IoT Systems.</b><br></a>
-                        XRDS: Crossroads, The ACM Magazine for Students Volume 22 Issue 2, Winter 2015. pp. 48-52, December 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_XRDS15.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_XRDS15">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_XRDS15.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_Talos_Sensys15"></a><b>Hoss Shafagh</b>, Anwar Hithnawi, Andreas Dröscher, Simon Duquennoy, Wen Hu<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys15_Talos.pdf"><b>Talos: Encrypted Query Processing for the Internet of Things.</b><br></a>
-                        <!--Proceedings of the 13th--> ACM Conference on Embedded Networked Sensor Systems (SenSys’15). Seoul, South Korea. pp. 197-210, November 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys15_Talos.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_SenSys15_Talos">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys15_Talos.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="hanwar:sirf:02"></a>Anwar Hithnawi, Vaibhav Kulkarni, Su Li, <b>Hoss Shafagh</b><br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_SRIF15_CIG.pdf"><b>Controlled Interference Generation for Wireless Coexistence Research.</b><br></a>
-                        <!--Proceedings of the--> Software Radio Implementation Forum (SRIF@MobiCom’15). Paris, France. pp. 19-24, September 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_SRIF15_CIG.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/hanwar_SRIF15_CIG">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_SRIF15_CIG.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="hanwar:ipsn:02"></a>Anwar Hithnawi, <b>Hoss Shafagh</b>, Simon Duquennoy<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN15_TIIM.pdf"><b>TIIM: Technology-Independent Interference Mitigation for Low-power Wireless Networks.</b><br></a>
-                        <!--Proceedings of the 14th--> ACM International Conference on Information Processing in Sensor Networks (IPSN'15). Seattle, WA, USA. pp. 1-12, April 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN15_TIIM.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/hanwar_IPSN15_TIIM">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_IPSN15_TIIM.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="hanwar:wintech:cti:14"></a>Anwar Hithnawi, <b>Hoss Shafagh</b>, Simon Duquennoy<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_wintech14.pdf"><b>Understanding the Impact of Cross Technology Interference on IEEE 802.15.4.</b><br></a>
-                        <!--Proceedings of the 9th--> ACM International Workshop on Wireless Network Testbeds, Experimental Evaluation and Characterization (WiNTECH@MobiCom’14), Maui, HI, USA. pp. 49-56, September 2014<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_wintech14.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/hanwar_wintech14">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_wintech14.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_delegtion_secon14"></a>René Hummen, <b>Hoss Shafagh</b>, Shahid Raza, Thiemo Voigt, Klaus Wehrle<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_secon14.pdf"><b>Delegation-based Authentication and Authorization for the IP-based Internet of Things.</b><br></a>
-                        <!--Proceedings of the 11th--> IEEE International Conference on Sensing, Communication, and Networking (SECON'14). Singapore. pp. 284-292, June 2014<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_secon14.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_secon14">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_secon14.pdf">.pdf</a>)
-                        <br><br>
-                        </ul>
-
-                        <br><h4>Posters and Demos:</h4></b>
-
-                        <ul>
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="Droplet_Poster_NSDI16"></a><b>Hoss Shafagh</b>, Anwar Hithnawi, Simon Duquennoy<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/1806.02057.pdf"><b>Towards Blockchain-based Auditable Storage and Sharing of IoT Data.</b><br></a>
-                        <!--The 14th--> USENIX Symposium on Networked Systems Design and Implementation (NSDI'17). BOSTON, MA, USA.
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="Talos_Demo_SenSys16"></a><b>Hoss Shafagh</b>, Lukas Burkhalter, Anwar Hithnawi<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSysposter16.pdf"><b>Demo Abstract: Talos a Platform for Processing Encrypted IoT Data.</b><br></a>
-                        <!--Proceedings of the 14th--> ACM Conference on Embedded Networked Sensor Systems (SenSys’16). Stanford, CA, USA. pp. 308-309, November 2016<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSysposter16.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_SenSysposter16">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSysposter16.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="hanwar:sensys:15"></a>Anwar Hithnawi, Su Li, <b>Hoss Shafagh</b>, Simon Duquennoy, James Gross<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_sensys15_poster.pdf"><b>Poster Abstract: Cross-Layer Optimization for Low-power Wireless Coexistence.</b><br></a>
-                        <!--Proceedings of the 13th--> ACM Conference on Embedded Networked Sensor Systems (SenSys’15). Seoul, South Korea. pp. 443-444, November 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_sensys15_poster.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/hanwar_sensys15_poster">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_sensys15_poster.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="KGJSK_SenSys15"></a>Jun Young Kim, Wen Hu, Sanjay Jha, <b>Hoss Shafagh</b>, Mohamed Ali Kaafar<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSysposter15.pdf"><b>Poster Abstract: Toward Efficient and Secure Code Dissemination Protocol for the Internet of Things.</b><br></a>
-                        <!--Proceedings of the 13th--> ACM Conference on Embedded Networked Sensor Systems (SenSys’15). November 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSysposter15.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_SenSysposter15">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSysposter15.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_CCS15"></a>Laurynas Riliskis, <b>Hoss Shafagh</b>, Philip Levis<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_CCSposter15.pdf"><b>POSTER: Computations on Encrypted Data in the Internet of Things Applications.</b><br></a>
-                        <!--Proceedings of the 22nd--> ACM Conference on Computer and Communications Security (CCS’15), October 12-16, 2015, Denver, CO, USA. pp. 1668-1670, October 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_CCSposter15.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_CCSposter15">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_CCSposter15.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_Encrypted_Data_mobicom15"></a><b>Hoss Shafagh</b>, Anwar Hithnawi, Andreas Dröscher, Simon Duquennoy, Wen Hu<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter15.pdf"><b>Poster: Towards Encrypted Query Processing for the Internet of Things.</b><br></a>
-                        <!--Proceedings of the 21th--> ACM International Conference on Mobile Computing and Networking (MobiCom’15). Paris, France. pp. 251-253, September 2015<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter15.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_mobicomposter15">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter15.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_proximity_mobicom14"></a><b>Hoss Shafagh</b>, Anwar Hithnawi<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter14.pdf"><b>Poster: Come Closer - Proximity-based Authentication for the Internet of Things.</b><br></a>
-                        <!--Proceedings of the 20th--> ACM International Conference on Mobile Computing and Networking (MobiCom’14). Maui, HI, USA. pp. 421-424, September 2014<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter14.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_mobicomposter14">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_mobicomposter14.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="shafagh_security_dcoss14"></a><b>Hoss Shafagh</b>, Anwar Hithnawi<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_dcossposter14.pdf"><b>Poster Abstract: Security Comes First, A Public-key Cryptography Framework for the Internet of Things.</b><br></a>
-                        <!--Proceedings of the 10th--> IEEE International Conference on Distributed Computing in Sensor Systems (DCOSS’14). Marina Del Rey, California, USA. pp. 135-136, May 2014<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_dcossposter14.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/mshafagh_dcossposter14">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_dcossposter14.pdf">.pdf</a>)
-                        <br><br>
-
-
-                        <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-                        <li><a name="hanwar:dcoss:02"></a>Anwar Hithnawi, <b>Hoss Shafagh</b>, Simon Duquennoy<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_dcoss14_poster.pdf"><b>Poster Abstract: Low-Power Wireless Channel Quality Estimation in the Presence of RF Smog.</b><br></a>
-                        <!--Proceedings of the 10th--> IEEE International Conference on Distributed Computing in Sensor Systems (DCOSS’14). Marina Del Rey, California, USA. pp. 137-138, May 2014<br>
-                        <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_dcoss14_poster.abstract.txt">Abstract</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/bibtex.html?file=papers/hanwar_dcoss14_poster">BibTeX</a>, Paper (<a class="publink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/publ/papers/hanwar_dcoss14_poster.pdf">.pdf</a>)
-                        <br><br>
-                        </ul>
-
-
-                        <br><h4>Prior to my Ph.D. program:</h4></b>
-                        <ul>
-                        <li>
-                        <b>Hoss Shafagh</b><br>
-                        <span>Leveraging Public-key-based Authentication for the Internet of Things</span><br>
-                        Master Thesis, RWTH Aachen University, Germany, 2013. Awarded the annual <a target="_blank" rel="noopener noreferrer" href="http://www.comsys.rwth-aachen.de/home/news-details/best-phd-thesis-and-best-master-thesis-awards/58c97f26c03a608e53af000127c6bffd/">KuVS Prize</a> for the best M.Sc. thesis in 2013.<br>
-                        <br>
-                        </li>
-
-                        <li>
-                        Shahid Raza, <b>Hoss Shafagh</b>, Kasun Hewage, René Hummen, Thiemo Voigt<br>
-                        <a target="_blank" rel="noopener noreferrer" href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6576185">Lithe: Lightweight Secure CoAP for the Internet of Things</a> <br>
-                        <!--Proceedings of--> IEEE Sensors Journal (Volume:13 ,  Issue: 10 ), Pages 3711--3720, October 2013.<br>
-                        <br>
-                        </li>
-
-
-                        <li>
-                        René Hummen, Jens Hiller, Hanno Wirtz, Martin Henze, <b>Hoss Shafagh</b>, Klaus Wehrle<br>
-                        <a target="_blank" rel="noopener noreferrer" href="http://www.comsys.rwth-aachen.de/fileadmin/papers/2013/2013-hummen-6lowpan.pdf">6LoWPAN Fragmentation Attacks and Mitigation Mechanisms</a> <br>
-                        <!--Proceedings of the 6th--> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec '13), Pages 55--66, April 2013, Budapest, Hungary. <br>
-                        <br>
-                        </li>
-
-
-                        <li>
-                        René Hummen, Jan Henrik Ziegeldorf, <b>Hoss Shafagh</b>, Shahid Raza, Klaus Wehrle<br>
-                        <a target="_blank" rel="noopener noreferrer" href="https://www.comsys.rwth-aachen.de/fileadmin/papers/2013/2013-hummen-towards.pdf">Towards Viable Certificate-based Authentication for the Internet of Things</a> <br>
-                        <!--Proceedings of the 2nd--> ACM Workshop on Hot Topics on Wireless Network Security and Privacy (HotWiSec '13), Pages 37--42, April 2013, Budapest, Hungary. <br>
-                        </li>
-                        </ul>
-                        <br>
-
-                        <br><h4>Standardization Documents</h4></b>
-                        <ul>
-                        <li>
-                            René Hummen, Johannes Gilger, <b>Hoss Shafagh</b><br>
-                            <a target="_blank" rel="noopener noreferrer" href="http://tools.ietf.org/html/draft-hummen-dtls-extended-session-resumption-01"> Extended DTLS Session Resumption for Constrained Network Environments</a><br>
-                            Internet-Draft, Document number: draft-hummen-dtls-extended-session-resumption-01</a><br>
-                            Internet Engineering Task Force, October 2013<br>
-                            <br>
-                        </li>
-
-                        <li>
-                            Shahid Raza, <b>Hoss Shafagh</b>, Olivier Dupont<br>
-                            <a target="_blank" rel="noopener noreferrer" href="http://tools.ietf.org/html/draft-raza-dice-compressed-dtls-00"> Compression of Record and Handshake Headers for Constrained Environments</a><br>
-                            Internet-Draft, Document number: draft-raza-dice-compressed-dtls-00</a><br>
-                            Internet Engineering Task Force, March 2014<br>
-                            <br>
-                        </li>
-
-                        </ul>
-                        <br>
-                        <br>
-                </div>
-            </div>
-        </div>
+    <section class="section" aria-labelledby="focus-heading">
+      <p class="eyebrow">Focus</p>
+      <h2 id="focus-heading">Areas of work</h2>
+      <div class="focus-grid">
+        <div><h3>Security engineering</h3><p>Identity, PKI, cryptography, foundational security platforms, and secure systems design.</p></div>
+        <div><h3>Technical leadership</h3><p>Building teams, developing engineers, setting technical direction, and connecting security strategy to implementation.</p></div>
+        <div><h3>Privacy and systems</h3><p>Encrypted data processing, cryptographic authorization, distributed systems, and data ownership.</p></div>
+      </div>
     </section>
 
-    <!-- teaching Section -->
-    <section id="teaching" class="teaching-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h1>Teaching </h1>
-
-
-                    <br><h4>Teaching Assistant at ETH Zurich:</h4></b>
-
-                    <p>My TA role includes in general varying tasks such as designing problem sets, teaching weekly tutorial sessions, grading assignments and course projects, correction of exams, helping in designing final exams, and guiding students on presenting and writing seminar research papers.
-                    I have been a teaching assistant for the following courses:
-                    </p>
-                    <ul>
-                        <li>
-                            <b>Informatics I for Electrical Engineers - </b> Fall
-                            <a target="_blank" rel="noopener noreferrer" href="https://people.inf.ethz.ch/mshafagh/info1-2017/"> 2016</a>
-                            <a target="_blank" rel="noopener noreferrer" href="https://people.inf.ethz.ch/mshafagh/info1-2017/"> 2017</a>
-                        </li>
-                        
-                        <p>
-                        The primary goal of this course is to teach first semester students how to program in C++.
-                        They learn object-oriented programming and simple data structures. My role as TA includes holding weekly recitations, giving feedback on assignments, etc.
-                        </p>
-                        
-                        <li>
-                            <b>Informatics II for Electrical Engineers - </b> Spring
-                                <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/FS2014/I2/">2014</a>,
-                                <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/FS2015/I2/">2015</a>,
-                                <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/FS2016/I2/">2016*</a>,
-                                <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/FS2017/I2/">2017*</a>
-                        </li>
-                        
-                        <p>
-                        This course is a continuation of Informatics I, with more focus on algorithms and data structures.
-                        The exercises are in Java and cover divide &amp; conquer principle, recursion, sort, backtracking, trees, and other fundamental data structures.
-                        They learn object-oriented programming and simple data structures.
-                        My role as TA includes holding weekly recitations, giving feedback on assignments, etc.
-                        </p>
-                        <p>
-                        Since 2016 I am the head TA in this course.
-                        In 2017, we successfully integrated <a target="_blank" rel="noopener noreferrer" href="https://codeboard.io">codeboard</a> as the submission platform for student assignments.
-                        </p>
-                        <li>
-                            <b>Ubiquitous Computing Seminar - </b> Fall
-                            <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/FS2014/UCS/">2014*</a>,
-                            <a target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/FS2015/UCS/">2015*</a>
-                        </li>
-                        In this class, students learn how to conduct scientific research, by reading papers and writing an overview seminar paper.
-                    </ul>
-                    * head TA: involves interviewing and hiring student TAs and coordinating the tutorials. In Informatics II 2017, we have more than 350 students and 14 TA.
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    
-    
-    
-    
-    <!-- Student Section -->
-    <section id="projects" class="projects-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h1>Mentorship</h1>
-                    
-                    <p>Summary of mentored student projects and student theses at ETH Zurich.</p> <br>
-                    <!--<p>
-                     Interested students in conducting bachelor/master thesis or a lab project in one of the following described projects can either send me an email or just drop by my office for a coffee to discuss further details.
-                     I am always looking for motivated and interested students who are ambitious about participating in ongoing research work.<br><br>
-                     </p>
-                    <p>
-                    <b>Note to Interested International Students:</b><br>
-                    Although we highly encourage international students to pursue theses or research projects within our group, we do not provide financial aid in this manner.
-                    We encourage you, though, to have a look at the <a target="_blank" rel="noopener noreferrer" href="http://www.mobilitaet.ethz.ch/incomings/programs/index_EN">exchange programs</a> at ETH Zurich for scholarships. Please contact us well in advance to facilitate your applications. <br><br>
-                    </p>
-                    -->
-                    
-                    
-                    <!--<h4>Available Projects</h4>
-                     
-                     <table class="students">
-                     
-                     <tr>
-                     <th>Type</th>
-                     <th>Title</th>
-                     <th>Supervisor</th>
-                     <th>Semester</th>
-                     </tr>
-                     
-                     <tr>
-                     <td align='center'>M</td>
-                     <td><a class="studlink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/abstract.html?file=/home/webvs/www/htdocs/edu/theses/availa-mshafagh-data-security-IoT">Data Security in the Internet of Things</a>
-                     </td>
-                     <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a></i></td>
-                     <td>available</td>
-                     </tr>
-                     
-                     <tr valign=top><td align='center'>M</td>
-                     <td><a class="studlink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/abstract.html?file=/home/webvs/www/htdocs/edu/theses/availa-mshafagh-data-security-IoT-dev">Data Security in the Internet of Things Applications</a></td>
-                     <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a>, <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a></i></td>
-                     <td>available</td>
-                     </tr>
-                     
-                     </table>
-                    
-                    <h4>Assigned Projects</h4>
-                    <table class="students">
-                        <tr>
-                            <th>Type</th>
-                            <th>Title</th>
-                            <th>Student</th>
-                            <th>Supervisor</th>
-                            <th>Semester</th>
-                        </tr>
-                     
-                        
-                        
-                        
-                        
-                    </table>
-                    <br>
-                     -->
-                
-                    <table class="students">
-                        <tr>
-                            <th>Type</th>
-                            <th>Title</th>
-                            <th>Student</th>
-                            <th>Supervisor</th>
-                            <th>Semester</th>
-                        </tr>
-                        
-                        
-                        <tr>
-                            <td align='center'>M</td>
-                            <td>Key Distribution and Management for Efficient Key Updates and Sharing of IoT Data</td>
-                            <td><i>Jason Friedman</i></td>
-                            <td><i>
-                                <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a><br>
-                                <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/burlukas/">Lukas Burkhalter</a>
-                            </i></td>
-                            <td>SS 18</td>
-                        </tr>
-                        
-                        <tr>
-                            <td align='center'>M</td>
-                            <td>Modular and Scalable Encrypted Time Series Data Processing</td>
-                            <td><i>Simon Peyer</i></td>
-                            <td><i>
-                                <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a><br>
-                                <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/burlukas/">Lukas Burkhalter</a>
-                            </i></td>
-                            <td>SS 18</td>
-                        </tr>
-                        
-                        
-                        
-                        <tr>
-                            <td align='center'>M</td>
-                            <td>Secure Sharing and Querying of Multidimensional Time-series Data</td>
-                            <td><i>Misels Kaporins</i></td>
-                            <td><i>
-                                <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a><br>
-                                <a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a>
-                            </i></td>
-                            <td>AS 17</td>
-                        </tr>
-                        
-                        
-                        <tr>
-                            <td align='center'>M</td>
-                            <td>Towards Blockchain-based Auditable Storage and Sharing of IoT Data</td>
-                            <td><i>Lukas Burkhalter</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a>
-                            <br><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a></i></td>
-                            <td>AS17</td>
-                        </tr>
-                        
-                        <tr>
-                            <td align='center'>M</td>
-                            <td>Privacy-Preserving Cloud Computation using Fully Homomorphic Encryption</td>
-                            <td><i>Alexander Viand</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a></i></td>
-                            <td>SS17</td>
-                        </tr>
-                        
-                        
-                        <tr>
-                            <td align='center'>L</td>
-                            <td>Proximity-based Authentication via Ambient RF Noise</td>
-                            <td><i>Jakob Hasse</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a></i></td>
-                            <td>AS16</td>
-                        </tr>
-                        
-                        <tr>
-                            <td align='center'>M</td>
-                            <td>Secure Analysis of Encrypted IoT Data</td>
-                            <td><i>Pascal Fischli</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a></i></td>
-                            <td>SS16</td>
-                        </tr>
-                        <tr>
-                            <td align='center'>L</td>
-                            <td>Developing IoT Applications on top of Encrypted Data</td>
-                            <td><i>Lukas Burkhalter,<br>Alexander Viand</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a></i></td>
-                            <td>AS15</td>
-                        </tr>
-                        <tr>
-                            <td align='center'>M</td>
-                            <td><a class="studlink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/abstract.html?file=/home/webvs/www/htdocs/edu/theses/mshafagh-secureIoT">A Public-key Cryptography Framework for the Internet of Things</a></td>
-                            <td><i>Andreas Droescher</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a></i></td>
-                            <td>SS15</td>
-                        </tr>
-                        <tr><td align='center'>M</td>
-                            <td><a class="studlink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/abstract.html?file=/home/webvs/www/htdocs/edu/theses/mshafagh-proximity_based_authentication">Proximity-based Authentication for the Internet of Things</a></td>
-                            <td><i>Dominic Plangger</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a>
-                                <br><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a></i></td>
-                            <td>SS15</td></tr>
-                        <tr>
-                            <td align='center'>B</td>
-                            <td>Encrypted Data Processing for the Internet of Things: User’s Perspective</td>
-                            <td><i>Lukas Burkhalter</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a>
-                            <br><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a></i></td>
-                            <td>SS15</td></tr>
-                        <tr>
-                            <td align='center'>B</td>
-                            <td><a class="studlink" target="_blank" rel="noopener noreferrer" href="http://www.vs.inf.ethz.ch/edu/abstract.html?file=/home/webvs/www/htdocs/edu/theses/fs2014-hanwar-cti">Understanding the Impact of Cross Technology Interference <br> on Low-power Wireless Networks</a></td>
-                            <td><i>Jan Wolf</i></td>
-                            <td><i><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/hanwar/">Anwar Hithnawi</a>
-                                <br><a class="publink" target="_blank" rel="noopener noreferrer" href="http://people.inf.ethz.ch/mshafagh/">Hoss Shafagh</a></i></td>
-                            <td>SS14</td>
-                        </tr>
-                    </table>
-                    
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    
-                </div>
-            </div>
-        </div>
-    </section>
-    
-
-    
-    
-    
-    <!-- Misc Section -->
-    <section id="misc" class="misc-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h1>Misc </h1>
-
-                    <h4>Useful Material</h4>
-                    <ul style="margin-bottom: -16px;">
-                        <li>
-                            <a target="_blank" rel="noopener noreferrer" href="http://groups.csail.mit.edu/netmit/wordpress/wp-content/themes/netmit/papers/HowtoRead.pdf">How to Read a Paper</a>
-                        </li>
-                        <li>
-                            <a  target="_blank" rel="noopener noreferrer" href="https://www.usenix.org/legacy/event/samples/submit/advice.html">
-                                How (and How Not) to Write a Good Systems Paper (Roy Levin, David Redell)</a>
-                        </li>
-                        <li>
-                            <a  target="_blank" rel="noopener noreferrer" href="http://www.cs.dartmouth.edu/~dfk/mobisys-tips.html">How to get a paper rejected from MobiSys (David Kotz)</a>
-                        </li>
-                        <li>
-                            <a target="_blank" rel="noopener noreferrer"  href="http://roblkw.com/ipsn/">Reflections of sitting on the IPSN 2015 Shadow TPC, Robert LiKamWa</a>
-                        </li>
-                        <li>
-                            <a target="_blank" rel="noopener noreferrer"  href="http://roblkw.com/tools.php#talks">How to give good talk!, Robert LiKamWa</a>
-                        </li>
-                        <li>
-                            <a target="_blank" rel="noopener noreferrer"  href="http://matt-welsh.blogspot.ch/">Matt Welsh</a>
-                        </li>
-
-                    </ul>
-
-                </div>
-            </div>
-        </div>
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <p class="eyebrow">Selected work</p>
+      <h2 id="work-heading">Systems that establish trust</h2>
+      <div class="work-list">
+        <article class="work-item"><h3>Security infrastructure and PKI at production scale</h3><p>Leading foundational cryptography services and partnering across engineering teams on secure system design.</p></article>
+        <article class="work-item"><h3>TimeCrypt</h3><p>Scalable, real-time analytics over encrypted time-series data with cryptographic access control.</p><div class="links"><a href="https://timecrypt.io">Project</a><a href="https://www.usenix.org/conference/nsdi20/presentation/burkhalter">Paper</a></div></article>
+        <article class="work-item"><h3>Droplet</h3><p>Decentralized authorization and access control for encrypted data streams without intermediary trust entities.</p><div class="links"><a href="https://dropletchain.github.io">Project</a><a href="https://www.usenix.org/conference/usenixsecurity20/presentation/shafagh">Paper</a></div></article>
+        <article class="work-item"><h3>Talos and Pilatus</h3><p>Practical encrypted data processing and selective sharing for resource-constrained and mobile systems.</p><div class="links"><a href="https://talos-crypto.github.io">Talos</a><a href="research.html#pilatus">Pilatus</a></div></article>
+      </div>
+      <a class="more-link" href="research.html">Explore research →</a>
     </section>
 
+    <span id="publication" class="legacy-anchor" aria-hidden="true"></span>
+    <section class="section" aria-labelledby="publications-heading">
+      <p class="eyebrow">Selected publications</p>
+      <h2 id="publications-heading">Research highlights</h2>
+      <div class="publication-list">
+        <article class="publication"><h3>Zeph: Cryptographic Enforcement of End-to-End Data Privacy</h3><p>OSDI 2021</p><div class="links"><a href="https://www.usenix.org/conference/osdi21/presentation/burkhalter">Paper</a></div></article>
+        <article class="publication"><h3>Droplet: Decentralized Authorization and Access Control for Encrypted Data Streams</h3><p>USENIX Security 2020</p><div class="links"><a href="https://www.usenix.org/conference/usenixsecurity20/presentation/shafagh">Paper</a></div></article>
+        <article class="publication"><h3>TimeCrypt: Encrypted Data Stream Processing at Scale with Cryptographic Access Control</h3><p>NSDI 2020</p><div class="links"><a href="https://www.usenix.org/conference/nsdi20/presentation/burkhalter">Paper</a><a href="https://arxiv.org/pdf/1811.03457.pdf">Extended version</a></div></article>
+        <article class="publication"><h3>Secure Sharing of Partially Homomorphic Encrypted IoT Data</h3><p>SenSys 2017</p><div class="links"><a href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys17_Pilatus.pdf">Paper</a></div></article>
+        <article class="publication"><h3>Talos: Encrypted Query Processing for the Internet of Things</h3><p>SenSys 2015</p><div class="links"><a href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_SenSys15_Talos.pdf">Paper</a></div></article>
+        <article class="publication"><h3>Delegation-based Authentication and Authorization for the IP-based Internet of Things</h3><p>SECON 2014</p><div class="links"><a href="http://www.vs.inf.ethz.ch/publ/papers/mshafagh_secon14.pdf">Paper</a></div></article>
+      </div>
+      <a class="more-link" href="publications.html">View publication details →</a>
+    </section>
 
+    <span id="teaching" class="legacy-anchor" aria-hidden="true"></span>
+    <span id="projects" class="legacy-anchor" aria-hidden="true"></span>
+    <span id="misc" class="legacy-anchor" aria-hidden="true"></span>
+  </main>
 
-
-
-
-    <div id="footer" class="modal-footer">
-        <div class="text-center">
-            <p>&copy; Copyright Hoss Shafagh 2026
-            <a target="_blank" rel="noopener noreferrer"  href="https://github.com/hosseinsh/startbootstrap-scrolling-nav">
-                <span class="fa-stack fa-lg">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                </span>
-            </a></p>
-        </div>
-    </div>
-
-
-
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-
-    <!-- Scrolling Nav JavaScript -->
-    <script src="js/jquery.easing.min.js"></script>
-    <script src="js/scrolling-nav.js"></script>
-
+  <footer class="site-footer"><p>Hoss Shafagh · San Francisco Bay Area</p></footer>
 </body>
 </html>

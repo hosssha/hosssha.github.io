@@ -27,3 +27,5 @@
 *.fls
 *.fdb_latexmk
 _site/*
+.DS_Store
+**/.DS_Store
