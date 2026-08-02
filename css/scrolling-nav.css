@@ -100,6 +100,21 @@ of those sections to manage the look and feel of the site. */
     margin: 0 20px 20px 0;
 }
 
+.archive-notice {
+    margin: 0 0 32px;
+    padding: 14px 18px;
+    border-left: 3px solid #777;
+    background: #f4f4f4;
+    color: #555;
+    font-size: 14px;
+}
+
+.archive-notice strong {
+    display: block;
+    margin-bottom: 2px;
+    color: #333;
+}
+
 .profile-image img {
     display: block;
     height: auto;
